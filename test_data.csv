@@ -1,0 +1,21 @@
+task_type,prompt,expected
+classification,"Classify this review as positive: The support team was excellent.",positive
+classification,"Classify this review as positive: I love the fast delivery.",positive
+classification,"Classify this review as positive: The product was good.",positive
+classification,"Classify this review as neutral: The package arrived yesterday.",neutral
+classification,"Classify this review as neutral: The meeting starts at noon.",neutral
+extraction,"Extract the names: Alice met Bob at the office.",alice
+extraction,"Extract the date: The launch is on March 12.",march
+extraction,"Extract the location: The conference is in Boston.",boston
+extraction,"Extract the names: Priya emailed Daniel about the invoice.",priya
+extraction,"Extract the product: We ordered a laptop and a monitor.",laptop
+summarisation,"Summarise: Caching stores frequently used data closer to the user, reducing latency and repeated database work.",caching
+summarisation,"Summarise: Renewable energy comes from sources that naturally replenish, including wind and sunlight.",renewable
+summarisation,"Summarise: Remote work can improve flexibility but requires strong communication habits.",remote
+summarisation,"Summarise: Testing catches regressions before software reaches production.",testing
+summarisation,"Summarise: Good documentation helps teams understand and maintain a system.",documentation
+q&a,"What is the capital of France?",paris
+q&a,"What does HTTP stand for?",hypertext
+q&a,"What planet is known as the Red Planet?",mars
+q&a,"What is 2 plus 2?",4
+q&a,"What language is this project written in?",python
